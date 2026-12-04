@@ -1,57 +1,57 @@
 {
-  "fetched": "2026-12-03T14:30:31.801Z",
+  "fetched": "2026-12-04T10:05:49.643Z",
   "indicators": {
-    "asx200": {
-      "price": 9121.6,
-      "changePct": 4.082703849928126,
-      "high52w": 9296.7,
-      "low52w": 8262.4
-    },
     "gold": {
-      "price": 3767.4,
-      "changePct": 2.771564187898955,
+      "price": 3662.7,
+      "changePct": -0.08456544274102143,
       "high52w": 5586.2,
       "low52w": 3425.2
     },
-    "vix": {
-      "price": 20.06,
-      "changePct": -15.749685006299874,
-      "high52w": 40.03,
-      "low52w": 13.38
-    },
     "oil": {
-      "price": 85.06,
-      "changePct": 3.228155339805821,
+      "price": 82.89,
+      "changePct": 0.594660194174751,
       "high52w": 119.48,
       "low52w": 54.98
     },
-    "treasury10y": {
-      "price": 5.06,
-      "changePct": 4.372937293729367,
-      "high52w": 5.364,
-      "low52w": 3.956
-    },
     "sp500": {
-      "price": 7349.59,
-      "changePct": 2.3223598662356415,
+      "price": 7405.98,
+      "changePct": 3.1074319413931626,
       "high52w": 7844.52,
       "low52w": 6316.91
     },
+    "vix": {
+      "price": 21.03,
+      "changePct": -4.234972677595627,
+      "high52w": 40.03,
+      "low52w": 13.38
+    },
+    "asx200": {
+      "price": 9161.9,
+      "changePct": 3.7164915776127425,
+      "high52w": 9296.7,
+      "low52w": 8262.4
+    },
+    "treasury10y": {
+      "price": 5.0759997,
+      "changePct": 4.702964108910887,
+      "high52w": 5.364,
+      "low52w": 0
+    },
     "audUsd": {
-      "price": 0.6633433166502489
+      "price": 0.6621512366667571
     },
     "bitcoin": {
-      "price": 52737,
-      "change24h": -11.1781261564522
+      "price": 50454,
+      "change24h": -5.701002647519552
     },
     "usUnemployment": {
       "price": 4.1
     },
-    "fedRate": {
-      "price": 3.88
-    },
     "usDebtGdp": {
       "price": 121.18773
+    },
+    "fedRate": {
+      "price": 3.88
     }
   }
 }
